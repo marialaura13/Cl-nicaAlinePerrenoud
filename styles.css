@@ -197,8 +197,7 @@ a {
 
 .hero h1,
 .section-heading h2,
-.about-copy h2,
-.cta-card h2 {
+.about-copy h2 {
   font-family: "Cormorant Garamond", serif;
   margin: 0;
   line-height: 1.05;
@@ -274,8 +273,7 @@ a {
 .gallery,
 .testimonials,
 .tips,
-.contact,
-.final-cta {
+.contact {
   max-width: 1280px;
   margin: 0 auto;
 }
@@ -544,31 +542,6 @@ a {
   margin-top: 0.35rem;
 }
 
-.final-cta {
-  padding-bottom: 5rem;
-}
-
-.cta-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-  padding: 2.2rem;
-  border-radius: 32px;
-  background: linear-gradient(135deg, rgba(184, 141, 58, 0.12) 0%, rgba(255,255,255,0.95) 100%);
-  border: 1px solid var(--border);
-}
-
-.cta-card span {
-  display: inline-block;
-  margin-bottom: 0.4rem;
-  color: var(--accent-strong);
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
 .site-footer {
   padding: 0 2rem 3rem;
   max-width: 1280px;
@@ -739,7 +712,6 @@ a {
 @media (max-width: 760px) {
   .site-header {
     padding: 1rem 1.25rem;
-    flex-wrap: wrap;
   }
 
   .site-footer {
@@ -789,8 +761,7 @@ a {
   }
 
   .btn-ghost {
-    order: 3;
-    width: 100%;
+    display: none;
   }
 
   .hero {
@@ -811,13 +782,46 @@ a {
     grid-column: span 1;
   }
 
-  .cta-card {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 }
 
 @media (max-width: 560px) {
+  .site-header {
+    gap: 0.75rem;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 0.6rem;
+  }
+
+  .brand-logo {
+    width: 76px;
+    flex: 0 0 auto;
+  }
+
+  .brand-copy {
+    min-width: 0;
+  }
+
+  .brand-name,
+  .brand-tag {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .brand-name {
+    font-size: 0.95rem;
+  }
+
+  .brand-tag {
+    font-size: 0.72rem;
+  }
+
+  .menu-toggle {
+    flex: 0 0 auto;
+  }
+
   .section {
     padding: 4.2rem 1.1rem;
   }
